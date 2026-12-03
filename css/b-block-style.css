@@ -1,0 +1,27 @@
+.block-layout{
+    padding: 4px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 6fr 1fr;
+    grid-template-rows: 1fr 1fr 6fr 1fr;
+    gap: 4px;
+    
+    grid-template-areas:
+        "bws-left block-1 block-1 bws-right"
+        "bws-left block-2 block-5 bws-right"
+        "bws-left block-2 block-4 bws-right"
+        "bws-left block-3 block-3 bws-right";
+}
+
+.bws-right{
+    grid-area: bws-right;
+}
+
+.bws-left{
+    grid-area: bws-left;
+}
+
+.block-1, .block-2, .block-3,  .block-5, .block-whitespace{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}

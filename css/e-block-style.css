@@ -1,0 +1,73 @@
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    grid-template-rows: 1fr 8fr 1fr;
+    gap: 2px;
+    padding: 2px;
+    box-sizing: border-box;
+
+    grid-template-areas:
+        "block-1 block-1"
+        "block-2 inner-block-container"
+        "block-5 block-5";
+}
+
+.block-red{
+    grid-area: block-red;
+    background-color: #ff0000;
+}
+
+.inner-block-container {
+    grid-area: inner-block-container;
+    display: grid;
+    background-color: #ffffff;
+    padding: 20px;
+    gap: 20px;
+
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 4fr;
+
+    grid-template-areas:
+        "block-red block-red"
+        "block-3 block-4";
+
+    min-height: 0;
+    box-sizing: border-box;
+}
+
+.block-red{
+    border: 2px solid #000000;
+}
+
+.block-3{
+    overflow: auto;
+    border: 2px solid #000000;
+
+    min-height: 0;
+}
+
+.block-4{
+    border: 2px solid #000000;
+}
+
+.block-1, .block-2, .block-4, .block-5{
+    display: flex;
+    align-items: center;
+    padding: 8px;
+}
+
+.block-1{
+    padding: 10px 40px;
+    justify-content: right;
+}
+
+.block-1 > div{
+    width: 60%;
+    height: 90%;
+    text-align: right;
+}
+
+.block-white-rectangle{
+    background-color: #ffffff;
+    border: 2px solid #000000;
+}

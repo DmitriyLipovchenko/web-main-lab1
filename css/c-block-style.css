@@ -1,0 +1,18 @@
+.block-layout{
+    padding: 4px;
+    display: grid;
+    grid-template-columns: 1fr 4fr 1fr;
+    grid-template-rows: 0.8fr 4fr 0.8fr;
+    gap: 4px;
+    
+    grid-template-areas:
+        "block-1 block-1 block-1"
+        "block-5 block-4 block-2"
+        "block-3 block-3 block-3";
+}
+
+.block-1, .block-2, .block-3,  .block-5, .block-whitespace{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
